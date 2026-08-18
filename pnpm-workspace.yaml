@@ -1,0 +1,9 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+linkWorkspacePackages: true
+verifyDepsBeforeRun: false
+strictDepBuilds: false
+allowBuilds:
+  esbuild: true

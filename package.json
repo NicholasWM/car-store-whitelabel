@@ -1,0 +1,15 @@
+{
+  "name": "car-store-whitelabel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "White label para loja de carros — monorepo com Express, React puro (FSD) e SQLite",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "pnpm --filter @cs/web build",
+    "start": "pnpm --filter @cs/api start",
+    "db:reset": "pnpm --filter @cs/api db:reset"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração de carro">
+  <rect width="640" height="360" fill="#e3ebf5"/>
+  <rect y="252" width="640" height="108" fill="#cfd9e6"/>
+  <line x1="0" y1="300" x2="640" y2="300" stroke="#b6c3d4" stroke-width="4" stroke-dasharray="28 20"/>
+  <g>
+    <path d="M84 250 C84 222 108 206 152 199 L196 158 C220 134 258 124 316 124 C374 124 414 136 440 158 L482 199 C528 206 556 220 556 246 L556 252 C556 264 548 272 534 272 L102 272 C88 272 84 262 84 250 Z" fill="#cbd5e1" stroke="rgba(15,23,42,.25)" stroke-width="2"/>
+    <path d="M214 162 C234 144 262 136 306 136 L306 186 L178 186 L192 172 Z" fill="#b8d4ee"/>
+    <path d="M322 136 C372 136 404 146 426 164 L444 186 L322 186 Z" fill="#b8d4ee"/>
+    <rect x="248" y="196" width="150" height="8" rx="4" fill="rgba(255,255,255,.55)"/>
+    <circle cx="188" cy="272" r="40" fill="#1f2937"/>
+    <circle cx="188" cy="272" r="22" fill="#cbd5e1"/>
+    <circle cx="452" cy="272" r="40" fill="#1f2937"/>
+    <circle cx="452" cy="272" r="22" fill="#cbd5e1"/>
+    <rect x="96" y="222" width="26" height="14" rx="7" fill="#ffe9a8"/>
+    <rect x="522" y="222" width="26" height="14" rx="7" fill="#ff9d9d"/>
+  </g>
+</svg>
